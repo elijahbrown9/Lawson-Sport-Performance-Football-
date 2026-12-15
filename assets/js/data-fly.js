@@ -7,10 +7,10 @@
 const FLY_LEADERBOARD = {
   boys: {
     label: 'Boys',
-    record: { mark: 1.000, name: 'SMITH', sport: 'FOOTBALL' },
+    record: { mark: 1.000, name: 'LA. SMITH', sport: 'FOOTBALL' },
     sports: ['FOOTBALL'],
     athletes: [
-      { name: 'SMITH', sports: ['FOOTBALL'], mark: 1.000 },
+      { name: 'LA. SMITH', sports: ['FOOTBALL'], mark: 1.000 },
       { name: 'M. JACKSON', sports: ['FOOTBALL'], mark: 1.010 },
       { name: 'NSOUGAN', sports: ['FOOTBALL'], mark: 1.046 },
       { name: 'GUERRIER', sports: ['FOOTBALL'], mark: 1.050 },
@@ -41,7 +41,7 @@ const FLY_LEADERBOARD = {
       { name: 'DANSBY', sports: ['FOOTBALL'], mark: 1.170 },
       { name: 'COX-BEY', sports: ['FOOTBALL'], mark: 1.175 },
       { name: 'FAULKNER', sports: ['FOOTBALL'], mark: 1.180 },
-      { name: 'L. SMITH', sports: ['FOOTBALL'], mark: 1.190 },
+      { name: 'LC. SMITH', sports: ['FOOTBALL'], mark: 1.190 },
       { name: 'WARE', sports: ['FOOTBALL'], mark: 1.195 },
       { name: 'CHIARCHIARO', sports: ['FOOTBALL'], mark: 1.210 },
       { name: 'GRACE', sports: ['FOOTBALL'], mark: 1.213 },

@@ -36,7 +36,7 @@ const LEADERBOARDS = {
       { name: 'STARNES', sports: ['FOOTBALL'], mark: 29 },
       { name: 'KRONG', sports: ['SOCCER'], mark: 28.9 },
       { name: 'BEAN', sports: ['FOOTBALL'], mark: 28.8 },
-      { name: 'L. SMITH', sports: ['FOOTBALL'], mark: 28.6 },
+      { name: 'LC. SMITH', sports: ['FOOTBALL'], mark: 28.6 },
       { name: 'GRACE', sports: ['FOOTBALL'], mark: 28.6 },
       { name: 'M. JACKSON', sports: ['FOOTBALL'], mark: 28.5 },
       { name: 'WILMOT', sports: ['BASKETBALL'], mark: 28.4 },
