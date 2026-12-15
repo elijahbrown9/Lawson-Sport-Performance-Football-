@@ -1,0 +1,73 @@
+/* Lawson Sport Performance — 10-yard fly leaderboard data
+   Marks are seconds through the 10-yard fly gate; lower is faster.
+   Best time counts, across the Aug–Sept 1 fly testing weeks and the
+   Dec 1 football test day. MPH is computed at render (20.4545 / time).
+   Same shape as LEADERBOARDS so the board renders the same way. */
+
+const FLY_LEADERBOARD = {
+  boys: {
+    label: 'Boys',
+    record: { mark: 1.000, name: 'LAMAR SMITH', sport: 'FOOTBALL' },
+    sports: ['FOOTBALL'],
+    athletes: [
+      { name: 'LAMAR SMITH', sports: ['FOOTBALL'], mark: 1.000 },
+      { name: 'M. JACKSON', sports: ['FOOTBALL'], mark: 1.010 },
+      { name: 'FIDEL', sports: ['FOOTBALL'], mark: 1.046 },
+      { name: 'GUERRIER', sports: ['FOOTBALL'], mark: 1.050 },
+      { name: 'OKEME', sports: ['FOOTBALL'], mark: 1.050 },
+      { name: 'JELLEH', sports: ['FOOTBALL'], mark: 1.066 },
+      { name: 'K. DAVIS', sports: ['FOOTBALL'], mark: 1.067 },
+      { name: 'STARNES', sports: ['FOOTBALL'], mark: 1.068 },
+      { name: 'BONDS', sports: ['FOOTBALL'], mark: 1.070 },
+      { name: 'BOYCE', sports: ['FOOTBALL'], mark: 1.070 },
+      { name: 'ALLISON', sports: ['FOOTBALL'], mark: 1.076 },
+      { name: 'FRAZER', sports: ['FOOTBALL'], mark: 1.080 },
+      { name: 'CRAIG', sports: ['FOOTBALL'], mark: 1.087 },
+      { name: 'HEAD', sports: ['FOOTBALL'], mark: 1.096 },
+      { name: 'BJ BEAN', sports: ['FOOTBALL'], mark: 1.105 },
+      { name: 'CRAIN', sports: ['FOOTBALL'], mark: 1.110 },
+      { name: 'HAMILTON', sports: ['FOOTBALL'], mark: 1.111 },
+      { name: 'CANNON', sports: ['FOOTBALL'], mark: 1.115 },
+      { name: 'POWERS', sports: ['FOOTBALL'], mark: 1.118 },
+      { name: 'BEASLEY', sports: ['FOOTBALL'], mark: 1.127 },
+      { name: 'GEORGE', sports: ['FOOTBALL'], mark: 1.128 },
+      { name: 'GRUBB', sports: ['FOOTBALL'], mark: 1.135 },
+      { name: 'GOLDEN', sports: ['FOOTBALL'], mark: 1.146 },
+      { name: 'BOWDEN', sports: ['FOOTBALL'], mark: 1.149 },
+      { name: 'N. SMITH', sports: ['FOOTBALL'], mark: 1.150 },
+      { name: 'ANDY', sports: ['FOOTBALL'], mark: 1.162 },
+      { name: 'SUONG', sports: ['FOOTBALL'], mark: 1.162 },
+      { name: 'BUTLER', sports: ['FOOTBALL'], mark: 1.165 },
+      { name: 'DANSBY', sports: ['FOOTBALL'], mark: 1.170 },
+      { name: 'RAMESES', sports: ['FOOTBALL'], mark: 1.175 },
+      { name: 'DILLARD', sports: ['FOOTBALL'], mark: 1.180 },
+      { name: 'L. SMITH', sports: ['FOOTBALL'], mark: 1.190 },
+      { name: 'WARE', sports: ['FOOTBALL'], mark: 1.195 },
+      { name: 'CHIARCHIARO', sports: ['FOOTBALL'], mark: 1.210 },
+      { name: 'GRACE', sports: ['FOOTBALL'], mark: 1.213 },
+      { name: 'BRIGGS', sports: ['FOOTBALL'], mark: 1.220 },
+      { name: 'HURT', sports: ['FOOTBALL'], mark: 1.240 },
+      { name: 'MERRIWETHER', sports: ['FOOTBALL'], mark: 1.240 },
+      { name: 'FOSTER', sports: ['FOOTBALL'], mark: 1.245 },
+      { name: 'PATTERSON', sports: ['FOOTBALL'], mark: 1.247 },
+      { name: 'J. WILLIAMS', sports: ['FOOTBALL'], mark: 1.250 },
+      { name: 'SWINNEY', sports: ['FOOTBALL'], mark: 1.258 },
+      { name: 'GORDON', sports: ['FOOTBALL'], mark: 1.275 },
+      { name: 'TORRES', sports: ['FOOTBALL'], mark: 1.291 },
+      { name: 'COVINGTON', sports: ['FOOTBALL'], mark: 1.300 },
+      { name: 'B. GALLOWAY', sports: ['FOOTBALL'], mark: 1.320 },
+      { name: 'LOCKERT', sports: ['FOOTBALL'], mark: 1.320 },
+      { name: 'GEARING', sports: ['FOOTBALL'], mark: 1.327 },
+      { name: 'MITCHELL', sports: ['FOOTBALL'], mark: 1.331 },
+      { name: 'LAWLESS', sports: ['FOOTBALL'], mark: 1.339 },
+      { name: 'S. WILLIAMS', sports: ['FOOTBALL'], mark: 1.339 },
+      { name: 'MIRSOLIVKHOV', sports: ['FOOTBALL'], mark: 1.345 },
+      { name: 'LEMCKEME', sports: ['FOOTBALL'], mark: 1.358 },
+      { name: 'HARDISON', sports: ['FOOTBALL'], mark: 1.380 },
+      { name: 'MULLEN', sports: ['FOOTBALL'], mark: 1.387 },
+      { name: 'D. COVINGTON', sports: ['FOOTBALL'], mark: 1.410 },
+      { name: 'PILLOW', sports: ['FOOTBALL'], mark: 1.441 },
+      { name: 'MCCLAIN', sports: ['FOOTBALL'], mark: 1.632 }
+    ]
+  }
+};

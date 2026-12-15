@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vertical Jump Leaderboards · Lawson Sport Performance</title>
-  <meta name="description" content="James Lawson Lightning vertical jump leaderboards — every tested athlete, boys and girls, ranked by best mark across all sports.">
+  <title>Leaderboards · Lawson Sport Performance</title>
+  <meta name="description" content="James Lawson Lightning leaderboards — vertical jump and 10-yard fly, every tested athlete ranked by best mark.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
   <link rel="stylesheet" href="assets/css/navy.css">
 </head>
@@ -27,7 +27,8 @@
   <header class="nv-hero">
     <div class="nv-wrap lb-hero">
       <p class="nv-eyebrow"><span class="bolt">⚡</span>James Lawson Lightning · Every Tested Athlete</p>
-      <h1>Vertical Jump <span class="accent">Leaderboards</span></h1>
+      <h1><span id="lb-title-event">Vertical Jump</span> <span class="accent">Leaderboards</span></h1>
+      <div class="lb-toggle lb-events" id="lb-events" role="group" aria-label="Choose a test"></div>
       <p class="lb-record" id="lb-record"></p>
       <div class="lb-toggle" id="lb-toggle" role="group" aria-label="Boys or girls board"></div>
       <div class="lb-filters" id="lb-filters" role="group" aria-label="Filter by sport"></div>
@@ -52,6 +53,7 @@
   </footer>
 
   <script src="assets/js/data-leaderboards.js"></script>
+  <script src="assets/js/data-fly.js"></script>
   <script src="assets/js/leaderboards.js"></script>
   <script>renderLeaderboards();</script>
 
